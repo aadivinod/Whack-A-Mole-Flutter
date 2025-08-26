@@ -1,0 +1,2 @@
+# Whack-A-Mole
+A simple and fun Whack-A-Mole game built in Flutter 🎮.  3×3 grid with randomly appearing moles.  Tap the mole before it disappears to score points.  Tracks time left, score, total moles appeared, and moles hit.  Smooth animations for mole pop-up and hit feedback.  Clean, responsive UI with rounded grid cells and subtle borders.  Ends with a Game Over dialog showing results and option to restart or return home.
